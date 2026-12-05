@@ -1,4 +1,5 @@
 name: Build Maven Central release candidate
+# The source POM declares its own nested relativePath to ether-parent.
 
 on:
   pull_request:
